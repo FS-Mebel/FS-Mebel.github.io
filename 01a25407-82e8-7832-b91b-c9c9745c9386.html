@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Форма смысла — корпусная мебель на заказ</title>
+  <meta name="description" content="Корпусная мебель на заказ по индивидуальным размерам: кухни, шкафы, гардеробные. Проект, материалы, производство, монтаж.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">Форма<span>смысла</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#how">Как работаем</a>
+        <a href="#materials">Материалы</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#request" class="btn btn-primary">Расчёт</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Корпусная мебель на заказ</p>
+          <h1>Мебель, которая встаёт в помещение точно — и остаётся в нём надолго</h1>
+          <p>Проектируем и производим кухни, шкафы и гардеробные по вашим размерам. Без типовых модулей: каждый чертёж — под конкретную стену, нишу и рост человека, который будет этим пользоваться.</p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-primary">Получить расчёт за 1 день</a>
+            <a href="#catalog" class="btn btn-secondary">Смотреть каталог</a>
+          </div>
+          <ul class="hero-facts">
+            <li>Производство — от <strong>18 рабочих дней</strong></li>
+            <li>Замер и 3D-проект — <strong>бесплатно</strong> при договоре</li>
+            <li>Гарантия на корпус — <strong>5 лет</strong></li>
+          </ul>
+        </div>
+        <aside class="hero-card">
+          <h2>Быстрый расчёт</h2>
+          <form class="request-form" id="request" action="#" method="post">
+            <label for="name">Как к вам обращаться</label>
+            <input id="name" name="name" type="text" placeholder="Имя" required>
+            <label for="phone">Телефон или Telegram</label>
+            <input id="phone" name="phone" type="tel" placeholder="+7 900 000-00-00" required>
+            <label for="item">Что нужно</label>
+            <select id="item" name="item">
+              <option>Кухня</option>
+              <option>Шкаф-купе</option>
+              <option>Гардеробная</option>
+              <option>Прихожая</option>
+              <option>Другое</option>
+            </select>
+            <label for="size">Примерные размеры (Ш × В × Г)</label>
+            <input id="size" name="size" type="text" placeholder="2400 × 2600 × 600">
+            <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+            <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Каталог</h2>
+          <p>Ориентировочные цены — точный расчёт даёт замер. Любую позицию делаем по вашим размерам.</p>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Кухня под потолок</h3>
+            <p class="card-meta">от 18 раб. дней · ЛДСП + МДФ-фасады</p>
+            <p>Верхние шкафы до потолка без зазора, цоколь под вентиляционный зазор, столешница 38 мм. Угловые решения с каруселью.</p>
+            <p class="price">от 95 000 ₽ за пог. м</p>
+          </article>
+          <article class="card">
+            <h3>Шкаф-купе в нишу</h3>
+            <p class="card-meta">от 14 раб. дней · ЛДСП, алюминий</p>
+            <p>Раздвижная система без нижней направляющей на полу — не спотыкаетесь. Наполнение под вещи, а не под картинку.</p>
+            <p class="price">от 48 000 ₽ за пог. м</p>
+          </article>
+          <article class="card">
+            <h3>Гардеробная комната</h3>
+            <p class="card-meta">от 20 раб. дней · кромка ПВХ 2 мм</p>
+            <p>Сетчатое наполнение, выдвижные корзины, подсветка с датчиком открытия. Проект под вашу длину вещей.</p>
+            <p class="price">от 32 000 ₽ за м² стены</p>
+          </article>
+          <article class="card">
+            <h3>Прихожая</h3>
+            <p class="card-meta">от 12 раб. дней · фасады на выбор</p>
+            <p>Скамья с ящиком для обуви, вешалка под рост взрослых и детей, зеркало в полный рост на фасаде.</p>
+            <p class="price">от 65 000 ₽ за комплект</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как работаем</h2>
+          <p>Пять шагов от первой заявки до монтажа. На каждом понятно, что происходит, сколько стоит и кто отвечает.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <h3>1. Заявка и короткий разговор</h3>
+            <p>Собираем задачу: что за помещение, где трубы и розетки, что храните. 15–20 минут по телефону или в Telegram.</p>
+          </li>
+          <li class="step">
+            <h3>2. Замер</h3>
+            <p>Выезжаем с лазерным дальномером: геометрия стен, углы, перепады, коммуникации. Чертёж замера остаётся у вас.</p>
+          </li>
+          <li class="step">
+            <h3>3. 3D-проект и смета</h3>
+            <p>Моделируем в реальных размерах, согласуем наполнение и фасады. Смета фиксированная — цена не меняется после подписания.</p>
+          </li>
+          <li class="step">
+            <h3>4. Производство</h3>
+            <p>Раскрой и кромление на ЧПУ, фасады отдельно от корпуса. Каждый элемент с маркировкой по чертежу — сборка без подгонки.</p>
+          </li>
+          <li class="step">
+            <h3>5. Монтаж</h3>
+            <p>Привозим, собираем, выравниваем по уровню, регулируем фасады. Убираем за собой. Акт и гарантийный талон.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="materials" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Материалы и фурнитура</h2>
+          <p>Не «элитные материалы», а позиции, которые можно проверить по артикулу.</p>
+        </div>
+        <div class="grid cards">
+          <article class="card">
+            <h3>Корпус — ЛДСП 16 мм</h3>
+            <p>Egger, класс эмиссии E1. Кромка ПВХ 0,4 мм на невидимых торцах, 2 мм на видимых.</p>
+          </article>
+          <article class="card">
+            <h3>Фасады</h3>
+            <p>МДФ 16 мм с эмалью, пластиком HPL или плёнкой ПВХ — зависит от бюджета и влажности помещения.</p>
+          </article>
+          <article class="card">
+            <h3>Фурнитура</h3>
+            <p>Петли и направляющие Blum, доводчики на каждом выдвижном ящике. Подъёмные механизмы — по запросу.</p>
+          </article>
+          <article class="card">
+            <h3>Столешницы</h3>
+            <p>Постформинг 38 мм или искусственный камень. Стыковка еврозапилом, бортик у стены в цвет.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Форма<span>смысла</span></h2>
+        <p>Корпусная мебель на заказ. Москва и Московская область: замер в день обращения при заявке до 12:00.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul>
+          <li>Телефон: <a href="tel:+74950000000">+7 495 000-00-00</a></li>
+          <li>Telegram: <a href="https://t.me/formasmysla">@formasmysla</a></li>
+          <li>Почта: <a href="mailto:hello@formasmysla.ru">hello@formasmysla.ru</a></li>
+          <li>Шоу-рум: Москва, ул. Примерная, д. 12, по записи</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Часы работы</h3>
+        <p>Пн–Пт 9:00–19:00<br>Сб 10:00–16:00</p>
+        <p class="legal">© 2026 Форма смысла · ИП не указан — заменить на реквизиты</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('open');
+    });
+    document.querySelector('.request-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Заявка отправлена (демо). Подключите приём заявок: укажите action у формы и сервис (FormSubmit.co, Web3Forms) или свой бэкенд.');
+    });
+  </script>
+</body>
+</html>
